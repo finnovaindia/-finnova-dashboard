@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Finnova Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <h2>Finnova Dashboard</h2>
+  <button onclick="toggleTheme()">Toggle Theme</button>
+</div>
+
+<div class="cards">
+  <div class="card">Total Trades: <span id="trades">0</span></div>
+  <div class="card">Win Rate: <span id="winrate">0%</span></div>
+  <div class="card">Net P&L: ₹<span id="pnl">0</span></div>
+</div>
+
+<canvas id="chart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
